@@ -1,157 +1,378 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StarCraft | سرور ماینکرفت</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="images/fav.png" type="image/png" />
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&family=Orbitron:wght@600&display=swap" rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXUS GAMING</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-  <div class="container">
-    <header>
-      <div class="logo">⭐ <span class="logo-text">StarCraft</span></div>
-      <button id="themeToggle" title="تغییر تم صفحه">🌓 تغییر تم صفحه</button>
-    </header>
 
-    <section class="intro">
-      <h2>🎮 به سرور ماینکرفت StarCraft خوش آمدید!</h2>
-      <p>
-        StarCraft یک سرور فعال، هیجان‌انگیز و دوستانه برای همه بازیکنان جاوا و بدراک است. از نسخه 1.8 به بالا در Java و از 1.21.50 به بالا در Bedrock پشتیبانی می‌شود.
-      </p>
-      <div class="ip-box">
-        <p><strong>IP سرور:</strong> 5.57.37.18</p>
-        <p><strong>نسخه:</strong> Java (1.8+) | Bedrock (1.21.50+)</p>
-      </div>
-      <a href="https://t.me/Starcraft_MC" class="btn">ورود به کانال تلگرام</a>
-    </section>
+<div id="loader">
 
-    <section class="ranks">
-      <h2>💎 خرید رنک‌های سرور</h2>
-      <div class="rank-grid">
-        <div class="rank">
-          <div class="rank-title">
-            <span>MVP</span>
-            <img src="images/icon.png" alt="MVP Icon" class="rank-icon animated-icon" />
-          </div>
-          <div class="rank-details">
-			• اضافه شدن 10 هزار کلیم بلاک
-<p>• ست دایمندی و تولز
-<p>• آیتم های ویژه مانند توتم ، گاد اپل و...
-<p>• دسترسی به back/
-<p>• پرفیکس اختصاصی
-<p>• قیمت 68 هزار تومان <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-          </div>
-        </div>
-        <div class="rank">
-          <div class="rank-title">
-            VIP
-            <img src="images/icon1.png" alt="VIP Icon" class="rank-icon animated-icon" />
-          </div>
-          <div class="rank-details">
-<p>• اضافه شدن 20 هزار کلیم بلاک
-<p>• ست دایمندی و تولز نیمه اینچنت
-<p>• آیتم های ویژه مانند توتم ، گاد اپل و...
-<p>• دسترسی به back/ و anvil/
-<p>• پرفیکس اختصاصی
-<p>• قابلیت چت رنگی
-<p>• قیمت 98 هزار تومان <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-          </div>
-        </div>
-        <div class="rank">
-          <div class="rank-title">
-            ELITE
-            <img src="images/icon2.png" alt="ELITE Icon" class="rank-icon animated-icon" />
-          </div>
-          <div class="rank-details">
-<p>• اضافه شدن 30 هزار کلیم بلاک
-<p>• ست ندرایتی و تولز نیمه اینچنت
-<p>• آیتم های ویژه مانند توتم ، گاد اپل و...
-<p>• دریافت +2 ست هوم
-<p>• دسترسی به anvil/ ، back و ec/
-<p>• پرفیکس اختصاصی
-<p>• قابلیت چت رنگی
-<p>• برجسته شدن اسم در تب
-<p>• قیمت 128 هزار تومان <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-          </div>
-        </div>
-        <div class="rank">
-          <div class="rank-title">
-            LEGEND
-            <img src="images/icon3.png" alt="LEGEND Icon" class="rank-icon animated-icon" />
-          </div>
-          <div class="rank-details">
-<p>• اضافه شدن 40 هزار کلیم بلاک
-<p>• ست ندرایتی و تولز فول اینچنت
-<p>• آیتم های ویژه مانند توتم ، گاد اپل و...
-<p>• دریافت +2 ست هوم
-<p>• دسترسی به ec ، /anvil ، /back/ و craft/
-<p>• پرفیکس اختصاصی
-<p>• قابلیت چت رنگی
-<p>• برجسته شدن اسم در تب
-<p>• قیمت 158 هزار تومان <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-          </div>
-        </div>
-      </div>
+<div class="loader-logo">
+NEXUS
+</div>
 
-      <div class="claim-toggle" onclick="toggleClaim()">🧱 تعرفه فروش کلیم بلاک (کلیک کنید)</div>
-      <div class="claim-details">
-        <div class="claim-grid">
-          <div class="claim-item">
-            <span>5k ClaimBlock</span>
-            <div class="claim-info">
-              <div class="price">20,000 تومان</div>
-              <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-            </div>
-          </div>
-          <div class="claim-item">
-            <span>10k ClaimBlock</span>
-            <div class="claim-info">
-              <div class="price">35,000 تومان</div>
-              <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-            </div>
-          </div>
-          <div class="claim-item">
-            <span>20k ClaimBlock</span>
-            <div class="claim-info">
-              <div class="price">60,000 تومان</div>
-              <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-            </div>
-          </div>
-          <div class="claim-item">
-            <span>30k ClaimBlock</span>
-            <div class="claim-info">
-              <div class="price">80,000 تومان</div>
-              <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-            </div>
-          </div>
-          <div class="claim-item">
-            <span>40k ClaimBlock</span>
-            <div class="claim-info">
-              <div class="price">100,000 تومان</div>
-              <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-            </div>
-          </div>
-          <div class="claim-item">
-            <span>50k ClaimBlock</span>
-            <div class="claim-info">
-              <div class="price">120,000 تومان</div>
-              <a href="https://t.me/off_tor" class="buy-btn">خرید</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<div class="loader-bar">
+<div class="loader-fill"></div>
+</div>
 
-      <p class="buy-text">جهت خرید ، گزینه انتخابی خود را به همراه یوزرنیم به  " فروشنده (off_tor@)"  که در پایین قرار دارد بفرستید.</p>
-      <a href="https://t.me/off_tor" class="btn">پیام به فروشنده</a>
-    </section>
+</div>
 
-    <footer>
-      © StarCraft 2025 | طراحی‌شده توسط Devil
-    </footer>
-  </div>
+<div class="cursor"></div>
 
-  <script src="script.js"></script>
+<div class="bg-grid"></div>
+<div class="bg-glow glow1"></div>
+<div class="bg-glow glow2"></div>
+<div class="bg-glow glow3"></div>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<span>NEXUS</span>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#">خانه</a></li>
+<li><a href="#">بازی‌ها</a></li>
+<li><a href="#">تورنمنت</a></li>
+<li><a href="#">اعضا</a></li>
+<li><a href="#">تماس</a></li>
+
+</ul>
+
+<a class="join-btn" href="#">
+JOIN NOW
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-badge">
+🔥 FUTURE OF GAMING
+</div>
+
+<h1>
+
+THE NEXT
+GENERATION
+
+<span>
+GAMING
+</span>
+
+EXPERIENCE
+
+</h1>
+
+<p>
+
+جایی که رقابت، تکنولوژی و هیجان
+در یک جهان سایبرپانکی بی‌نظیر
+به هم می‌رسند.
+
+</p>
+
+<div class="hero-buttons">
+
+<button class="primary-btn">
+PLAY NOW
+</button>
+
+<button class="secondary-btn">
+WATCH TRAILER
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<div class="sphere"></div>
+
+<div class="floating-card card1">
+FPS
+</div>
+
+<div class="floating-card card2">
+RPG
+</div>
+
+<div class="floating-card card3">
+MMO
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+
+<h2 data-target="500">0</h2>
+
+<p>تورنمنت</p>
+
+</div>
+
+<div class="stat">
+
+<h2 data-target="120">0</h2>
+
+<p>بازی فعال</p>
+
+</div>
+
+<div class="stat">
+
+<h2 data-target="900">0</h2>
+
+<p>هزار بازیکن</p>
+
+</div>
+
+<div class="stat">
+
+<h2 data-target="99">0</h2>
+
+<p>% رضایت</p>
+
+</div>
+
+</section>
+
+<section class="section-title">
+
+<h2>
+
+FEATURED GAMES
+
+</h2>
+
+<p>
+
+محبوب‌ترین بازی‌های این ماه
+
+</p>
+
+</section>
+
+<section class="games">
+
+<div class="game-card">
+
+<div class="game-image game1"></div>
+
+<div class="game-content">
+
+<h3>CYBER STRIKE</h3>
+
+<p>
+
+نبردی در آینده‌ای نئونی.
+
+</p>
+
+<button>
+EXPLORE
+</button>
+
+</div>
+
+</div>
+
+<div class="game-card">
+
+<div class="game-image game2"></div>
+
+<div class="game-content">
+
+<h3>GALAXY WAR</h3>
+
+<p>
+
+فتح کهکشان‌ها و نبردهای فضایی.
+
+</p>
+
+<button>
+EXPLORE
+</button>
+
+</div>
+
+</div>
+
+<div class="game-card">
+
+<div class="game-image game3"></div>
+
+<div class="game-content">
+
+<h3>SHADOW LEGION</h3>
+
+<p>
+
+دنیایی تاریک و افسانه‌ای.
+
+</p>
+
+<button>
+EXPLORE
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="tournament">
+
+<div class="tournament-left">
+
+<h2>
+
+WORLD CHAMPIONSHIP
+
+</h2>
+
+<p>
+
+بزرگ‌ترین تورنمنت سال با جوایز میلیون دلاری.
+
+</p>
+
+<button>
+REGISTER
+</button>
+
+</div>
+
+<div class="tournament-right">
+
+<div class="prize-card">
+
+<h3>
+
+$2,500,000
+
+</h3>
+
+<span>
+
+PRIZE POOL
+
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="team">
+
+<h2>
+
+TOP PLAYERS
+
+</h2>
+
+<div class="team-grid">
+
+<div class="player">
+<div class="avatar"></div>
+<h3>PHANTOM</h3>
+</div>
+
+<div class="player">
+<div class="avatar"></div>
+<h3>NEXA</h3>
+</div>
+
+<div class="player">
+<div class="avatar"></div>
+<h3>VENOM</h3>
+</div>
+
+<div class="player">
+<div class="avatar"></div>
+<h3>BLADE</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="newsletter">
+
+<h2>
+
+JOIN THE ELITE
+
+</h2>
+
+<p>
+
+برای دریافت اخبار و تورنمنت‌ها عضو شوید.
+
+</p>
+
+<div class="newsletter-box">
+
+<input type="email" placeholder="Email">
+
+<button>
+
+SUBSCRIBE
+
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-logo">
+
+NEXUS
+
+</div>
+
+<p>
+
+© 2026 NEXUS GAMING
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
-          </html>
+</html>
